@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+PyMuPDF
+python-docx
+faiss-cpu
+torch
+transformers
+sentence-transformers
+accelerate
+scipy
+tqdm
